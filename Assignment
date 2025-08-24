@@ -1,0 +1,34 @@
+Case 1: Hiring Bot
+
+What’s happening:
+The company uses an AI to screen job applicants. It looks at resumes and flags some candidates as “not suitable.”
+
+What could go wrong:
+
+* Fairness: The AI tends to reject female applicants with career gaps, which is biased.
+* Transparency: Applicants don’t know why they were rejected.
+* Accountability: Who fixes the AI when it’s unfair?
+
+How to fix it responsibly:**
+Introduce bias auditing and retraining. Feed the AI more diverse data, include candidates with career gaps, and test its decisions regularly. Also, provide a clear explanation to applicants when they’re rejected.
+
+Vibe blog snippet:
+"Imagine a robot judge who only looks at resumes, ignoring life stories. That’s our Hiring Bot! With a little AI retraining, it can start seeing talent, not just gaps."
+
+
+Case 2: School Proctoring AI
+
+What’s happening:
+The system flags students as “cheating” based on eye movement patterns during exams.
+
+What could go wrong:
+
+Fairness:** Neurodivergent students get flagged unfairly.
+Privacy:** Constant monitoring can feel invasive.
+Accountability:** Teachers may rely on AI without questioning false positives.
+
+How to fix it responsibly:
+Combine AI with human review. Train the AI on **diverse student behaviors** and allow flagged cases to be manually checked before taking action.
+
+Vibe blog snippet:
+"Our AI eyes are everywhere—but sometimes they see ghosts! By teaching it to understand all kinds of students, we can stop innocent pupils from being unfairly punished."
